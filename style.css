@@ -595,3 +595,4 @@ main { overflow-x: clip; }
 @media (max-width: 720px) {
   .nav a.htel { display: none; }
 }
+.mnav a[href^="tel:"] { margin-top: 8px; font: 600 20px/1 var(--sans); letter-spacing: .02em; font-variant-numeric: tabular-nums; color: var(--gold); }
