@@ -4,30 +4,383 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Варианты дизайна</title>
-<style>
-  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: #111; color: #eee; }
-  main { width: min(1100px, 100% - 40px); margin: 0 auto; padding: 60px 0; }
-  h1 { font-size: 28px; margin: 0 0 10px; }
-  .lead { margin: 0 0 34px; color: #999; max-width: 640px; }
-  .list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  a { display: block; padding: 24px; border-radius: 16px; text-decoration: none; color: inherit; background: #1c1c1c; transition: transform .2s; }
-  a:hover { transform: translateY(-3px); }
-  i { display: block; height: 130px; border-radius: 10px; margin-bottom: 18px; }
-  b { display: block; font-size: 18px; margin-bottom: 6px; }
-  span { color: #999; font-size: 14px; }
-  @media (max-width: 760px) { .list { grid-template-columns: 1fr; } }
-</style>
+<title>Шоу Бутик | Детские и новогодние праздники под ключ в Москве</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-  <h1>Варианты дизайна сайта</h1>
-  <p class="lead">Три варианта главной страницы. В каждом есть переключатель «Зима / Круглый год»: зимой на первый план выходят новогодние программы. Макеты работают и на телефоне.</p>
-  <div class="list">
-    <a href="boutique/"><i style="background: radial-gradient(circle at 80% 20%, #8b5cf6, transparent 60%), radial-gradient(circle at 10% 90%, #e05cf0, transparent 60%), #0b0912"></i><b>1. Праздник бутик</b><span>Тёмный с фиолетовым градиентом. Программы карточками с фильтрами, внизу видео в формате сториз.</span></a>
-    <a href="svet/"><i style="background: repeating-linear-gradient(45deg, transparent 0 4px, #d6232b 4px 5px, transparent 5px 7px, #1f7a45 7px 8px, transparent 8px 11px), repeating-linear-gradient(-45deg, transparent 0 4px, #d6232b 4px 5px, transparent 5px 7px, #1f7a45 7px 8px, transparent 8px 11px), #fff; box-shadow: inset 0 0 0 10px #fff"></i><b>2. Колода</b><span>Светлый, в цветах игральных карт. Каждая программа оформлена как карта: нажмите, и она перевернётся рубашкой с подробностями.</span></a>
-    <a href="barhat/"><i style="background: radial-gradient(circle at 50% 0, #5c1028, #16060c 70%); border-bottom: 3px solid #e6cc9a"></i><b>3. Бархат</b><span>Театральный: винный бархат, золото и фото в арках. Сайт праздничного агентства: направления, страницы шоу с видео, праздник под ключ и статьи. Зимой бархат становится изумрудным.</span></a>
+<body class="is-winter">
+
+<header class="header">
+  <div class="wrap header__inner">
+    <nav class="nav nav--left">
+      <a href="shows/">Шоу</a>
+      <a href="#catalog">Программы</a>
+      <a href="#turnkey">Под ключ</a>
+    </nav>
+    <a href="./" class="logo">Шоу Бутик<small>праздничное агентство</small></a>
+    <nav class="nav nav--right">
+      <a href="articles/">Статьи</a>
+      <a href="#booking">Контакты</a>
+      <button class="season" id="season" aria-pressed="true" title="Зимний режим"><span class="season__track"><span class="season__knob"></span></span><span data-season="winter">Зима</span><span data-season="year">Весь год</span></button>
+    </nav>
+    <button class="burger" aria-label="Меню" aria-controls="mnav"><span></span><span></span></button>
   </div>
+  <nav class="mnav" id="mnav">
+    <a href="shows/">Шоу</a><a href="#directions">Направления</a><a href="#catalog">Программы</a><a href="#turnkey">Под ключ</a><a href="#academy">Академия магии</a><a href="#quests">Квесты</a><a href="articles/">Статьи</a><a href="tel:+79036882482">+7 903 688-24-82</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="drape" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__left">
+        <p class="eyebrow"><span data-season="winter">Сезон 2026/27</span><span data-season="year">Москва и область</span></p>
+        <h1>
+          <span data-season="winter">Новогодние праздники <i>под ключ</i></span>
+          <span data-season="year">Праздники с <i>волшебством</i> под ключ</span>
+        </h1>
+        <p class="hero__lead">
+          <span data-season="winter">Дед Мороз фокусник, Снегурочка, Баба Яга, квесты и иллюзионное шоу. Возьмём на себя всё: от сценария до подарков.</span>
+          <span data-season="year">Тематические праздники, академия магии, квесты на день рождения и шоу иллюзий. Возьмём на себя всё: от сценария до торта.</span>
+        </p>
+        <div class="hero__actions">
+          <a href="#directions" class="btn btn--gold">Выбрать праздник</a>
+          <a href="tel:+79036882482" class="hero__phone">+7 903 688-24-82</a>
+        </div>
+      </div>
+      <div class="hero__arch">
+        <div class="arch" data-season="winter"><img src="img/dm-room.webp" alt="Дед Мороз фокусник"></div>
+        <div class="arch" data-season="year"><img src="img/dance.webp" alt="Шоу на празднике" style="object-position: 45% 50%"></div>
+        <span class="arch__sign">Праздник под ключ</span>
+      </div>
+      <ul class="hero__facts">
+        <li><b>20+</b><span>лет праздников</span></li>
+        <li><b>7</b><span>направлений</span></li>
+        <li><b>15 мин</b><span>на ответ по заявке</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="directions">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Направления</p>
+        <h2>Какой праздник <i>устроим</i>?</h2>
+      </div>
+      <div class="dirs">
+        <a href="#catalog" class="dir" data-go="ny"><span class="dir__img"><img src="img/dm-tree.webp" alt="" loading="lazy" style="object-position: 40% 40%"></span><b>Новогодние программы</b><span>Дед Мороз, Снегурочка, Баба Яга</span></a>
+        <a href="shows/tematicheskie.html" class="dir"><span class="dir__img"><img src="img/folk.webp" alt="" loading="lazy" style="object-position: 30% 40%"></span><b>Тематические праздники</b><span>Пираты, супергерои, принцессы</span></a>
+        <a href="#academy" class="dir"><span class="dir__img"><img src="img/robe.webp" alt="" loading="lazy" style="object-position: 50% 15%"></span><b>Академия магии</b><span>Волшебная школа на один день</span></a>
+        <a href="#quests" class="dir"><span class="dir__img"><img src="img/magic-hat.webp" alt="" loading="lazy" style="object-position: 50% 20%"></span><b>Квесты на день рождения</b><span>Загадки, поиски и финальный сюрприз</span></a>
+        <a href="#face" class="dir"><span class="dir__img"><img src="img/metro.webp" alt="" loading="lazy"></span><b>Фейс контроль</b><span>Розыгрыш гостей прямо на входе</span></a>
+        <a href="#turnkey" class="dir"><span class="dir__img"><img src="img/stage.webp" alt="" loading="lazy" style="object-position: 60% 50%"></span><b>Праздник под ключ</b><span>Сценарий, артисты, декор, фото</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shows" id="shows">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Шоу</p>
+        <h2>Посмотрите, как это <i>выглядит</i></h2>
+        <p class="head__lead">Видео с настоящих выступлений. Выберите формат, чтобы увидеть шоу целиком.</p>
+      </div>
+      <div class="showcards">
+        <a href="shows/detskoe-shou.html" class="showcard reveal" style="--d:0"><span class="showcard__media"><video muted loop playsinline preload="none" poster="img/v/assistent.webp" data-src="video/assistent.mp4"></video></span><span class="showcard__text"><b>Детское иллюзионное шоу</b><span>Шляпа с сюрпризами, платки, цветы из воздуха и фокусы в руках у детей.</span></span></a>
+        <a href="shows/tematicheskie.html" class="showcard reveal" style="--d:1"><span class="showcard__media"><video muted loop playsinline preload="none" poster="img/v/baba-yaga.webp" data-src="video/baba-yaga.mp4"></video></span><span class="showcard__text"><b>Тематические шоу</b><span>Баба Яга, пираты, академия магии и новогодние сказки с фокусами.</span></span></a>
+        <a href="shows/akademiya-magii.html" class="showcard reveal" style="--d:2"><span class="showcard__media"><img src="img/robe.webp" alt="" loading="lazy"></span><span class="showcard__text"><b>Академия магии</b><span>Мантии, палочки, распределение по факультетам и урок настоящих фокусов.</span></span></a>
+        <a href="shows/feis-kontrol.html" class="showcard reveal" style="--d:3"><span class="showcard__media"><img src="img/metro.webp" alt="" loading="lazy"></span><span class="showcard__text"><b>Фейс контроль</b><span>Строгий охранник на входе, который оказывается фокусником.</span></span></a>
+        <a href="shows/svadby.html" class="showcard reveal" style="--d:4"><span class="showcard__media"><video muted loop playsinline preload="none" poster="img/v/restoran.webp" data-src="video/restoran.mp4"></video></span><span class="showcard__text"><b>Свадьбы и юбилеи</b><span>Фокусы для гостей, иллюзии на сцене и пародия на звезду эстрады.</span></span></a>
+        <a href="shows/mikromagiya.html" class="showcard reveal" style="--d:5"><span class="showcard__media"><video muted loop playsinline preload="none" poster="img/v/monety.webp" data-src="video/monety.mp4"></video></span><span class="showcard__text"><b>Микромагия</b><span>Монеты, карты и огонь прямо в руках у гостей на фуршете и выставке.</span></span></a>
+        <a href="shows/festivali.html" class="showcard reveal" style="--d:6"><span class="showcard__media"><video muted loop playsinline preload="none" poster="img/v/fakel.webp" data-src="video/fakel.mp4"></video></span><span class="showcard__text"><b>Городские праздники</b><span>Огненные номера и фокусы для парков, фестивалей и летних сцен.</span></span></a>
+        <a href="shows/" class="showcard showcard--all reveal" style="--d:7"><span class="showcard__text"><b>Все шоу</b><span>Семь форматов на одной странице</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="catalog">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Программы</p>
+        <h2>Выберите своё <i>волшебство</i></h2>
+        <div class="filters">
+          <button class="is-active" data-filter="all">Все</button>
+          <button data-filter="ny">Новый год</button>
+          <button data-filter="theme">Тематические</button>
+          <button data-filter="academy">Академия магии</button>
+          <button data-filter="quest">Квесты</button>
+          <button data-filter="magic">Шоу фокусов</button>
+          <button data-filter="corp">Компаниям</button>
+          <button data-filter="wedding">Свадьбы</button>
+        </div>
+      </div>
+      <div class="catalog">
+        <article class="item" data-cat="ny magic"><div class="item__img"><img src="img/dm-room.webp" alt="" loading="lazy"></div><span class="item__badge">Хит сезона</span><h3>Дед Мороз фокусник</h3><p>Иллюзионное шоу, в котором ребёнок становится ассистентом</p><div class="item__foot"><span>45 мин</span><b>от 6 500 ₽</b></div><button class="item__btn" data-program="Дед Мороз фокусник">Выбрать</button></article>
+        <article class="item" data-cat="ny"><div class="item__img"><img src="img/dm-studio.webp" alt="" loading="lazy" style="object-position: 50% 15%"></div><h3>Дед Мороз</h3><p>Поздравление, игры и подарки из волшебного мешка</p><div class="item__foot"><span>30 мин</span><b>от 4 500 ₽</b></div><button class="item__btn" data-program="Дед Мороз">Выбрать</button></article>
+        <article class="item" data-cat="ny"><div class="item__img"><img src="img/dm-tree.webp" alt="" loading="lazy" style="object-position: 40% 50%"></div><h3>Дед Мороз и Снегурочка</h3><p>Классика в паре: хоровод, загадки, фокусы</p><div class="item__foot"><span>40 мин</span><b>от 7 000 ₽</b></div><button class="item__btn" data-program="Дед Мороз и Снегурочка">Выбрать</button></article>
+        <article class="item" data-cat="ny theme"><div class="item__img"><img src="img/baba-yaga-2.webp" alt="" loading="lazy" style="object-position: 50% 20%"></div><h3>Баба Яга</h3><p>Для тех, кто уже не верит в Деда Мороза</p><div class="item__foot"><span>40 мин</span><b>от 5 000 ₽</b></div><button class="item__btn" data-program="Баба Яга">Выбрать</button></article>
+        <article class="item" data-cat="ny quest"><div class="item__img"><img src="img/magic-light.webp" alt="" loading="lazy" style="object-position: 50% 20%"></div><span class="item__badge">Новинка</span><h3>Новогодний квест</h3><p>Ищем пропавший посох Деда Мороза по подсказкам</p><div class="item__foot"><span>60 мин</span><b>от 8 000 ₽</b></div><button class="item__btn" data-program="Новогодний квест">Выбрать</button></article>
+        <article class="item" data-cat="theme"><div class="item__img"><img src="img/folk.webp" alt="" loading="lazy" style="object-position: 30% 40%"></div><h3>Пиратская вечеринка</h3><p>Карта сокровищ, морские испытания и настоящий клад</p><div class="item__foot"><span>60 мин</span><b>от 7 500 ₽</b></div><button class="item__btn" data-program="Пиратская вечеринка">Выбрать</button></article>
+        <article class="item" data-cat="theme"><div class="item__img item__img--empty"><span>+</span></div><h3>Своя тема</h3><p>Супергерои, принцессы, мультфильмы. Соберём программу под ваш запрос</p><div class="item__foot"><span>по запросу</span><b>от 7 000 ₽</b></div><button class="item__btn" data-program="Своя тема">Обсудить</button></article>
+        <article class="item" data-cat="academy theme"><div class="item__img"><img src="img/robe.webp" alt="" loading="lazy" style="object-position: 50% 20%"></div><span class="item__badge">Круглый год</span><h3>Академия магии</h3><p>Распределение по факультетам, зелья и волшебные палочки</p><div class="item__foot"><span>90 мин</span><b>от 12 000 ₽</b></div><button class="item__btn" data-program="Академия магии">Выбрать</button></article>
+        <article class="item" data-cat="academy magic"><div class="item__img"><img src="img/magic-cards.webp" alt="" loading="lazy" style="object-position: 50% 20%"></div><h3>Мастер-класс фокусов</h3><p>Дети учатся трём фокусам и уносят реквизит домой</p><div class="item__foot"><span>45 мин</span><b>от 6 000 ₽</b></div><button class="item__btn" data-program="Мастер-класс фокусов">Выбрать</button></article>
+        <article class="item" data-cat="quest"><div class="item__img"><img src="img/magic-hat.webp" alt="" loading="lazy" style="object-position: 50% 20%"></div><h3>Квест «Тайна фокусника»</h3><p>Пропал волшебный цилиндр, и только дети могут его найти</p><div class="item__foot"><span>60 мин</span><b>от 8 000 ₽</b></div><button class="item__btn" data-program="Квест «Тайна фокусника»">Выбрать</button></article>
+        <article class="item" data-cat="magic"><div class="item__img"><img src="img/levitation.webp" alt="" loading="lazy" style="object-position: 45% 50%"></div><h3>Шоу фокусов</h3><p>Левитация человека и ещё 50 фокусов на день рождения или юбилей</p><div class="item__foot"><span>45 мин</span><b>от 6 000 ₽</b></div><button class="item__btn" data-program="Шоу фокусов">Выбрать</button></article>
+        <article class="item" data-cat="corp magic wedding"><div class="item__img"><img src="img/disc.webp" alt="" loading="lazy" style="object-position: 50% 25%"></div><h3>Микромагия</h3><p>Фокусы в руках у гостей, прямо за столом во время фуршета</p><div class="item__foot"><span>от 60 мин</span><b>от 12 000 ₽</b></div><button class="item__btn" data-program="Микромагия">Выбрать</button></article>
+        <article class="item" data-cat="corp"><div class="item__img"><img src="img/stage.webp" alt="" loading="lazy" style="object-position: 60% 50%"></div><h3>Корпоративное шоу</h3><p>Сценические иллюзии, которые сплотят команду и развеселят зал</p><div class="item__foot"><span>от 60 мин</span><b>от 15 000 ₽</b></div><button class="item__btn" data-program="Корпоративное шоу">Выбрать</button></article>
+        <article class="item" data-cat="wedding corp"><div class="item__img"><img src="img/wedding.webp" alt="" loading="lazy"></div><h3>Свадебное шоу</h3><p>Чудеса для молодожёнов и гостей, которые запомнятся вместе с днём свадьбы</p><div class="item__foot"><span>от 45 мин</span><b>от 15 000 ₽</b></div><button class="item__btn" data-program="Свадебное шоу">Выбрать</button></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section feature" id="academy">
+    <div class="wrap feature__grid">
+      <div class="feature__media"><div class="arch arch--static"><img src="img/robe.webp" alt="Академия магии" loading="lazy" style="object-position: 50% 15%"></div></div>
+      <div class="feature__text">
+        <p class="eyebrow">Академия магии</p>
+        <h2>Волшебная школа <i>на один день</i></h2>
+        <p>Праздник для детей от 6 до 12 лет в духе книг о юных волшебниках. Каждый гость получает мантию, палочку и диплом выпускника академии.</p>
+        <ol class="steps">
+          <li><b>Распределение</b>Волшебная шляпа делит гостей на факультеты</li>
+          <li><b>Зельеварение</b>Безопасные опыты с дымом и цветной водой</li>
+          <li><b>Урок фокусов</b>Каждый учится настоящему фокусу</li>
+          <li><b>Экзамен</b>Командные испытания и вручение дипломов</li>
+        </ol>
+        <div class="feature__foot"><span>90 мин · до 20 детей</span><b>от 12 000 ₽</b></div>
+        <div class="hero__actions"><a href="#booking" class="btn btn--gold" data-program="Академия магии">Забронировать</a><a href="shows/akademiya-magii.html" class="btn">Смотреть видео</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quests">
+    <div class="wrap velvet">
+      <div class="head head--center">
+        <p class="eyebrow">Квесты на день рождения</p>
+        <h2>Приключение, где герой <i>ваш ребёнок</i></h2>
+      </div>
+      <div class="quests">
+        <article class="quest"><span class="quest__age">6+ лет</span><h3>Тайна фокусника</h3><p>Пропал волшебный цилиндр. Чтобы вернуть его, нужно разгадать шифры и пройти испытания иллюзиониста.</p><button class="quest__btn" data-program="Квест «Тайна фокусника»">Выбрать</button></article>
+        <article class="quest"><span class="quest__age">5+ лет</span><h3>Пиратский клад</h3><p>Карта сокровищ разорвана на части. Собираем её по всей квартире или кафе и открываем сундук.</p><button class="quest__btn" data-program="Пиратская вечеринка">Выбрать</button></article>
+        <article class="quest"><span class="quest__age">9+ лет</span><h3>Побег из замка</h3><p>Команда заперта в заколдованном замке. Логика, загадки и один настоящий фокус на выходе.</p><button class="quest__btn" data-program="Своя тема">Выбрать</button></article>
+      </div>
+      <ul class="quest__how">
+        <li><b>I</b>Сценарий под возраст и количество гостей</li>
+        <li><b>II</b>Ведущий в образе и весь реквизит</li>
+        <li><b>III</b>Проводим дома, в кафе или на природе</li>
+        <li><b>IV</b>Финальный сюрприз для именинника</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section feature feature--reverse" id="face">
+    <div class="wrap feature__grid">
+      <div class="feature__media"><div class="frame"><img src="img/metro.webp" alt="Фейс контроль на празднике" loading="lazy"></div></div>
+      <div class="feature__text">
+        <p class="eyebrow">Фейс контроль</p>
+        <h2>Розыгрыш, который начинается <i>у входа</i></h2>
+        <p>Строгий охранник проверяет гостей по «списку», находит у них в карманах чужие вещи и купюры, а потом оказывается фокусником. Лучший способ разморозить гостей с первой минуты.</p>
+        <ul class="ticks">
+          <li>Юбилеи, свадьбы и корпоративы</li>
+          <li>Гости ничего не подозревают до финала</li>
+          <li>Можно продолжить шоу фокусов в зале</li>
+        </ul>
+        <div class="feature__foot"><span>от 60 мин</span><b>от 10 000 ₽</b></div>
+        <div class="hero__actions"><a href="#booking" class="btn btn--gold" data-program="Фейс контроль">Заказать розыгрыш</a><a href="shows/feis-kontrol.html" class="btn">Смотреть видео</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="turnkey">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Под ключ</p>
+        <h2>Организуем праздник <i>целиком</i></h2>
+        <p class="head__lead">Вы рассказываете, каким видите праздник. Мы собираем команду, считаем смету и берём на себя всё остальное.</p>
+      </div>
+      <div class="services">
+        <div><b>✦</b><h3>Сценарий и ведущий</h3><p>Программа под возраст, тему и формат</p></div>
+        <div><b>✦</b><h3>Артисты и шоу</h3><p>Фокусники, аниматоры, Дед Мороз</p></div>
+        <div><b>✦</b><h3>Декор и шары</h3><p>Оформление зала, фотозона</p></div>
+        <div><b>✦</b><h3>Фото и видео</h3><p>Репортаж и короткий ролик</p></div>
+        <div><b>✦</b><h3>Торт и угощения</h3><p>Кейтеринг и сладкий стол</p></div>
+        <div><b>✦</b><h3>Площадка</h3><p>Подберём кафе, лофт или выезд на дом</p></div>
+      </div>
+      <ol class="timeline">
+        <li><b>Заявка</b>Перезваниваем за 15 минут</li>
+        <li><b>Смета</b>Готовим варианты за один день</li>
+        <li><b>Подготовка</b>Согласуем детали и сценарий</li>
+        <li><b>Праздник</b>Вы отдыхаете вместе с гостями</li>
+      </ol>
+      <div class="center"><a href="#booking" class="btn btn--gold" data-program="Праздник под ключ">Рассчитать праздник</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="team">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Команда</p>
+        <h2>Артисты, которым <i>доверяют</i></h2>
+      </div>
+      <div class="team">
+        <figure><img src="img/table.webp" alt="" loading="lazy"><figcaption><b>Тарас Гусак</b>Иллюзионист, заслуженный артист России</figcaption></figure>
+        <figure><img src="img/dm-studio.webp" alt="" loading="lazy" style="object-position: 50% 15%"><figcaption><b>Дед Мороз</b>Фокусник со стажем 20 лет</figcaption></figure>
+        <figure><img src="img/baba-yaga-2.webp" alt="" loading="lazy" style="object-position: 50% 20%"><figcaption><b>Баба Яга</b>Колдует с огнём на новогодних ёлках</figcaption></figure>
+        <figure><img src="img/parody.webp" alt="" loading="lazy" style="object-position: 52% 30%"><figcaption><b>Пародист</b>Поздравление голосом звезды эстрады</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section stories" id="stories">
+    <div class="wrap head head--center">
+      <p class="eyebrow">Видео</p>
+      <h2>Моменты с <i>праздников</i></h2>
+    </div>
+    <div class="stories__track" id="storiesTrack" data-stories>
+      <button class="story" data-story data-src="video/show.mp4" data-img="img/dm-tree.webp"><span class="story__ring"><img src="img/dm-tree.webp" alt="" loading="lazy" style="object-position: 40% 40%"></span><span class="story__title">Дед Мороз</span></button>
+      <button class="story" data-story data-src="video/roza.mp4" data-img="img/v/roza.webp"><span class="story__ring"><img src="img/v/roza.webp" alt="" loading="lazy"></span><span class="story__title">Роза</span></button>
+      <button class="story" data-story data-src="video/baba-yaga.mp4" data-img="img/baba-yaga-2.webp"><span class="story__ring"><img src="img/baba-yaga-2.webp" alt="" loading="lazy" style="object-position: 50% 15%"></span><span class="story__title">Баба Яга</span></button>
+      <button class="story" data-story data-src="video/shlyapa.mp4" data-img="img/v/shlyapa.webp"><span class="story__ring"><img src="img/v/shlyapa.webp" alt="" loading="lazy"></span><span class="story__title">Шляпа</span></button>
+      <button class="story" data-story data-src="video/assistent.mp4" data-img="img/v/assistent.webp"><span class="story__ring"><img src="img/v/assistent.webp" alt="" loading="lazy"></span><span class="story__title">Помощник</span></button>
+      <button class="story" data-story data-src="video/platok.mp4" data-img="img/v/platok.webp"><span class="story__ring"><img src="img/v/platok.webp" alt="" loading="lazy"></span><span class="story__title">Платок</span></button>
+      <button class="story" data-story data-src="video/zonty.mp4" data-img="img/v/zonty.webp"><span class="story__ring"><img src="img/v/zonty.webp" alt="" loading="lazy"></span><span class="story__title">Зонты</span></button>
+      <button class="story" data-story data-src="video/monety.mp4" data-img="img/v/monety.webp"><span class="story__ring"><img src="img/v/monety.webp" alt="" loading="lazy"></span><span class="story__title">Монета</span></button>
+      <button class="story" data-story data-src="video/vystavka.mp4" data-img="img/v/vystavka.webp"><span class="story__ring"><img src="img/v/vystavka.webp" alt="" loading="lazy"></span><span class="story__title">Выставка</span></button>
+      <button class="story" data-story data-src="video/ogon.mp4" data-img="img/v/ogon.webp"><span class="story__ring"><img src="img/v/ogon.webp" alt="" loading="lazy"></span><span class="story__title">Огонь</span></button>
+      <button class="story" data-story data-src="video/karty.mp4" data-img="img/v/karty.webp"><span class="story__ring"><img src="img/v/karty.webp" alt="" loading="lazy"></span><span class="story__title">Фестиваль</span></button>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="articles">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Статьи</p>
+        <h2>Полезное для <i>родителей</i></h2>
+      </div>
+      <div class="posts">
+        <a href="articles/kak-vybrat-deda-moroza.html" class="post"><span class="post__img"><img src="img/dm-studio.webp" alt="" loading="lazy" style="object-position: 50% 15%"></span><span class="post__meta">Новый год · 5 минут</span><b>Как выбрать Деда Мороза и не разочаровать ребёнка</b></a>
+        <a href="articles/" class="post"><span class="post__img"><img src="img/magic-hat.webp" alt="" loading="lazy" style="object-position: 50% 20%"></span><span class="post__meta">Квесты · 4 минуты</span><b>Квест дома: как устроить приключение в обычной квартире</b></a>
+        <a href="articles/" class="post"><span class="post__img"><img src="img/robe.webp" alt="" loading="lazy" style="object-position: 50% 15%"></span><span class="post__meta">Идеи · 6 минут</span><b>10 тем для детского дня рождения, которые нравятся всем</b></a>
+      </div>
+      <div class="center"><a href="articles/" class="btn">Все статьи</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="head head--center">
+        <p class="eyebrow">Отзывы · 5,0 на Яндекс Картах</p>
+        <h2>Говорят <i>гости</i></h2>
+      </div>
+      <div class="reviews">
+        <figure><blockquote>Сын до сих пор уверен, что Дед Мороз настоящий. Конфета исчезла у него из кулака и нашлась в кармане папы.</blockquote><figcaption>Анна, мама Вани</figcaption></figure>
+        <figure><blockquote>Заказывали академию магии на 9 лет. Дети две недели потом показывали друг другу фокусы.</blockquote><figcaption>Ирина</figcaption></figure>
+        <figure><blockquote>Фейс контроль на юбилее: гости сначала обиделись на охранника, а потом аплодировали стоя.</blockquote><figcaption>Олег</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap faq-wrap">
+      <div class="head head--center"><h2>Вопросы</h2></div>
+      <div class="faq">
+        <details open><summary>За сколько дней бронировать?</summary><p>На декабрь лучше за две или три недели, на 31 декабря ещё в ноябре. В остальное время года обычно хватает недели.</p></details>
+        <details><summary>Можно совместить несколько программ?</summary><p>Да. Например, квест для детей и шоу фокусов для всех гостей. Соберём программу и посчитаем стоимость под ваш вариант.</p></details>
+        <details><summary>Что входит в праздник под ключ?</summary><p>Всё, что нужно: сценарий, ведущий, артисты, декор, фото и видео, угощения и площадка. Берёте только то, что нужно вам.</p></details>
+        <details><summary>Выезжаете за город?</summary><p>Да, выезд в область оплачивается отдельно и зависит от расстояния.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <div class="wrap">
+      <div class="booking">
+        <div class="booking__text">
+          <p class="eyebrow">Заявка</p>
+          <h2>Обсудим ваш <i>праздник</i></h2>
+          <p>Перезвоним в течение 15 минут, подберём программу и пришлём смету.</p>
+          <a href="tel:+79036882482" class="booking__phone">+7 903 688-24-82</a>
+          <div class="messengers"><a href="https://t.me/magic_man11111" class="mlink mlink--tg" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.8-1.4-1.5zM8.7 14l9.6-6c.5-.3.9-.1.5.2l-8 7.2-.3 3.3L8.7 14z"/></svg></i>Telegram</a><a href="tel:+79036882482" class="mlink mlink--tel"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></i>Позвонить</a></div>
+        </div>
+        <form class="form" novalidate>
+          <label>Ваше имя<input type="text" name="name" required></label>
+          <label>Телефон<input type="tel" name="phone" required></label>
+          <div class="form__row">
+            <label>Дата<input type="date" name="date"></label>
+            <label>Праздник
+              <select name="program" id="programSelect">
+                <option>Помогите выбрать</option>
+                <option>Праздник под ключ</option>
+                <option>Дед Мороз фокусник</option>
+                <option>Дед Мороз</option>
+                <option>Дед Мороз и Снегурочка</option>
+                <option>Баба Яга</option>
+                <option>Новогодний квест</option>
+                <option>Пиратская вечеринка</option>
+                <option>Своя тема</option>
+                <option>Академия магии</option>
+                <option>Мастер-класс фокусов</option>
+                <option>Квест «Тайна фокусника»</option>
+                <option>Шоу фокусов</option>
+                <option>Фейс контроль</option>
+                <option>Микромагия</option>
+                <option>Корпоративное шоу</option>
+                <option>Свадебное шоу</option>
+                <option>Городской праздник</option>
+              </select>
+            </label>
+          </div>
+          <label class="check"><input type="checkbox" required><span>Даю <a href="legal/soglasie.html" target="_blank">согласие на обработку персональных данных</a> и принимаю <a href="legal/privacy.html" target="_blank">политику конфиденциальности</a></span></label>
+          <button type="submit" class="btn btn--gold">Отправить заявку</button>
+          <p class="form__done" hidden>Спасибо! Перезвоним в течение 15 минут.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <a href="./" class="logo">Шоу Бутик<small>праздничное агентство</small></a>
+    <nav class="footer__nav"><a href="shows/">Шоу</a><a href="#directions">Направления</a><a href="#academy">Академия магии</a><a href="#quests">Квесты</a><a href="#face">Фейс контроль</a><a href="#turnkey">Под ключ</a><a href="articles/">Статьи</a></nav>
+    <p>Москва и область · <a href="tel:+79036882482">+7 903 688-24-82</a> · <a href="mailto:taras1111@yandex.ru">taras1111@yandex.ru</a> · <a href="legal/privacy.html">Политика конфиденциальности</a></p>
+    <div class="messengers messengers--foot"><a href="https://t.me/magic_man11111" class="mlink mlink--tg" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M21.4 4.3 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.8-1.4-1.5zM8.7 14l9.6-6c.5-.3.9-.1.5.2l-8 7.2-.3 3.3L8.7 14z"/></svg></i>Telegram</a><a href="tel:+79036882482" class="mlink mlink--tel"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></i>Позвонить</a></div>
+    <details class="req">
+      <summary>ИП Гусак Тарас Романович · ИНН 552809980761 · ОГРНИП 324900100002715</summary>
+      <dl>
+        <dt>Организация</dt><dd>Индивидуальный предприниматель Гусак Тарас Романович</dd>
+        <dt>Юридический адрес</dt><dd>271112, Россия, Запорожская обл., г. Бердянск, ул. Первомайская, д. 34, кв. 17</dd>
+        <dt>ИНН</dt><dd>552809980761</dd>
+        <dt>ОГРНИП</dt><dd>324900100002715</dd>
+        <dt>Расчётный счёт</dt><dd>40802810400005878623</dd>
+        <dt>Банк</dt><dd>АО «Тинькофф Банк»</dd>
+        <dt>БИК</dt><dd>044525974</dd>
+        <dt>ИНН банка</dt><dd>7710140679</dd>
+        <dt>Корр. счёт</dt><dd>30101810145250000974</dd>
+        <dt>Адрес банка</dt><dd>127287, г. Москва, ул. Хуторская 2-я, д. 38А, стр. 26</dd>
+      </dl>
+    </details>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+79036882482">Позвонить</a>
+  <a href="#booking" class="mobile-bar__main">Оставить заявку</a>
+</div>
+
+<div class="viewer" id="viewer" hidden>
+  <div class="viewer__box">
+    <div class="viewer__bars" id="viewerBars"></div>
+    <div class="viewer__top"><b id="viewerTitle"></b><button class="viewer__close" aria-label="Закрыть">×</button></div>
+    <div class="viewer__media" id="viewerMedia"></div>
+    <button class="viewer__zone viewer__zone--prev" aria-label="Предыдущее"></button>
+    <button class="viewer__zone viewer__zone--next" aria-label="Следующее"></button>
+    <a href="#booking" class="viewer__cta">Хочу так же</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
