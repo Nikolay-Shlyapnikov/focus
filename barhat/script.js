@@ -12,11 +12,14 @@
     var winter = body.classList.contains('is-winter');
     items.forEach(function (item) {
       var cats = item.dataset.cat.split(' ');
-      var off = !winter && cats.indexOf('ny') > -1;
+      var off = !winter && f !== 'ny' && cats.indexOf('ny') > -1;
       item.classList.toggle('is-hidden', off || (f !== 'all' && cats.indexOf(f) === -1));
     });
   }
   filters.forEach(function (b) { b.addEventListener('click', function () { applyFilter(b.dataset.filter); }); });
+  document.querySelectorAll('[data-go]').forEach(function (a) {
+    a.addEventListener('click', function () { applyFilter(a.dataset.go); });
+  });
 
   var season = document.getElementById('season');
   function isWinterDate(d) {
@@ -37,6 +40,7 @@
   setSeason(saved ? saved === 'winter' : isWinterDate(new Date()));
 
   var select = document.getElementById('programSelect');
+  if (!select) return;
   document.querySelectorAll('[data-program]').forEach(function (el) {
     el.addEventListener('click', function () {
       select.value = el.dataset.program;
