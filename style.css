@@ -628,3 +628,5 @@ main { overflow-x: clip; }
 .reviews figcaption { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .reviews__ava { display: grid; place-items: center; width: 64px; height: 64px; overflow: hidden; border-radius: 50%; border: 1px solid var(--gold); background: linear-gradient(135deg, rgba(243, 223, 182, .18), rgba(0, 0, 0, .3)); font: italic 500 26px/1 var(--serif); letter-spacing: 0; text-transform: none; color: var(--gold); }
 .reviews__ava img { width: 100%; height: 100%; object-fit: cover; }
+.frame--tall { max-width: 440px; margin: 0 auto; }
+.frame--tall img { aspect-ratio: 4 / 5; }
