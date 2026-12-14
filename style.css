@@ -161,7 +161,7 @@ body:not(.is-winter) [data-season="winter"],
 
 .booking { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; padding: 70px; border: 1px solid var(--gold); border-radius: 32px; background: radial-gradient(circle at 0 0, var(--velvet), transparent 60%), var(--bg-2); }
 .booking__text > p:not(.eyebrow) { margin: 24px 0; color: var(--muted); }
-.booking__phone { display: block; margin-bottom: 24px; font: italic 500 30px/1 var(--serif); text-decoration: none; color: var(--gold); }
+.booking__phone { display: block; margin-bottom: 24px; font: 600 28px/1 var(--sans); letter-spacing: .02em; font-variant-numeric: tabular-nums; text-decoration: none; color: var(--gold); }
 .messengers { display: flex; flex-wrap: wrap; gap: 8px; }
 .messengers a { padding: 11px 20px; border: 1px solid var(--line); border-radius: 100px; font-size: 14px; text-decoration: none; }
 .messengers a:hover { border-color: var(--gold); }
@@ -582,3 +582,16 @@ main { overflow-x: clip; }
 .article__table td { color: var(--muted); }
 .reels > .reel:first-child { margin-left: auto; }
 .reels > .reel:last-child { margin-right: auto; }
+.nav a.htel { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 100px; font: 600 15px/1 var(--sans); letter-spacing: .02em; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--text); transition: border-color .2s, color .2s; }
+.nav a.htel:hover { border-color: var(--gold); color: var(--gold); }
+.htel svg { width: 15px; height: 15px; fill: var(--gold); }
+@media (max-width: 1240px) {
+  .nav--right { gap: 20px; }
+  .nav--right a[href$="#booking"] { display: none; }
+}
+@media (max-width: 1020px) {
+  .nav--right a[href$="articles/"], .nav--right a[href="./"] { display: none; }
+}
+@media (max-width: 720px) {
+  .nav a.htel { display: none; }
+}
