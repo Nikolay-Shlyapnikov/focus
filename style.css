@@ -521,6 +521,7 @@ main { overflow-x: clip; }
 .mlink i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font: normal 700 9px/1 var(--sans); }
 .mlink svg { width: 16px; height: 16px; fill: currentColor; }
 .mlink--tg i { background: #2aabee; color: #fff; }
+.mlink--vk i { background: #0077ff; color: #fff; font-size: 10px; }
 .mlink--max i { background: linear-gradient(135deg, #3d7bff, #8a3dff); color: #fff; }
 .mlink--tel i { background: linear-gradient(135deg, #f3dfb6, var(--gold-2)); color: #2a1410; }
 .messengers--foot { flex-basis: 100%; }
