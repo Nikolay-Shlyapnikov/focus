@@ -623,3 +623,5 @@ main { overflow-x: clip; }
   .article__table--facts td { font-size: 15px; }
 }
 .item__foot small, .feature__foot small { display: block; margin-top: 4px; font-size: 11px; letter-spacing: .04em; opacity: .75; }
+.article__media--tall { max-width: 440px; margin-left: auto; margin-right: auto; }
+.article__media--tall img { aspect-ratio: 3 / 4; }
