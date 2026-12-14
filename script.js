@@ -79,6 +79,23 @@
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  if (!still && matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.showcard').forEach(function (c) {
+      c.addEventListener('mousemove', function (e) {
+        var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        c.classList.add('is-live');
+        c.style.setProperty('--ry', (x - .5) * 10 + 'deg');
+        c.style.setProperty('--rx', (.5 - y) * 8 + 'deg');
+        c.style.setProperty('--mx', x * 100 + '%');
+        c.style.setProperty('--my', y * 100 + '%');
+      });
+      c.addEventListener('mouseleave', function () {
+        c.style.setProperty('--rx', '0deg');
+        c.style.setProperty('--ry', '0deg');
+      });
+    });
+  }
+
   document.querySelectorAll('.rt').forEach(function (b) {
     b.addEventListener('click', function () {
       var f = document.createElement('iframe');
