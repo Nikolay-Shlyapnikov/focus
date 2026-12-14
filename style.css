@@ -622,3 +622,4 @@ main { overflow-x: clip; }
   .article__table--facts th, .article__table--facts td { padding: 10px 6px; }
   .article__table--facts td { font-size: 15px; }
 }
+.item__foot small, .feature__foot small { display: block; margin-top: 4px; font-size: 11px; letter-spacing: .04em; opacity: .75; }
